@@ -1485,7 +1485,7 @@ dev = [
 
 [[package]]
 name = "pyrig-runtime-overrides"
-version = "2.17.17"
+version = "2.17.19"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyrig" },
@@ -1493,9 +1493,9 @@ dependencies = [
     { name = "pyrig-runtime" },
     { name = "typer" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/70/a5/e5249cea25fccfa6613037e56ffafcd78538cce89a2e5d1f730e7a2ca2b1/pyrig_runtime_overrides-2.17.17.tar.gz", hash = "sha256:3d0b1b35458296353d5cac4a7b4dde2a381bf9cbaaa938f6bcbd8736f2f3cbd0", size = 6314, upload-time = "2026-12-21T17:49:30.8Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/52/26/d5a190fb6011cf5e39043b85d06b3a1d2e67ba1bab638c0fce3945552bac/pyrig_runtime_overrides-2.17.19.tar.gz", hash = "sha256:e05562f83c0e710f4fece41ffb8f042a4e3989216efdfd24d0cec50532810218", size = 6319, upload-time = "2026-12-23T19:18:10.295Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6a/9b/e4db3617501e233f114d514ab63f1e91260fa19bf44eed3f3048ead045e0/pyrig_runtime_overrides-2.17.17-py3-none-any.whl", hash = "sha256:bb2198f41eeaf29a35cc1bce578a366a5fbb5e6185a579d9ac424c0931dd64b6", size = 7787, upload-time = "2026-12-21T17:49:29.968Z" },
+    { url = "https://files.pythonhosted.org/packages/3b/0d/ffb9930bb45e4f04d8b35f8b3d6ca4ddd88b164289996d43f89e67ac9de2/pyrig_runtime_overrides-2.17.19-py3-none-any.whl", hash = "sha256:3d2753bd8da8456d726881693b41b609b40eb690a4d18a9fe13dd7ef16d059f6", size = 7788, upload-time = "2026-12-23T19:18:09.48Z" },
 ]
 
 [[package]]
