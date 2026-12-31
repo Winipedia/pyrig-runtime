@@ -1396,14 +1396,14 @@ wheels = [
 
 [[package]]
 name = "pyrig-pypi"
-version = "4.2.18"
+version = "4.2.20"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyrig" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/7b/9b/38f9aaded4175ea2a0dff6badccfee8680a2521b59e02a6da2fc0e70e449/pyrig_pypi-4.2.18.tar.gz", hash = "sha256:39f7a763292cb1cea482b0239a7eb8c664496c356213b7add09e7f5638d7a70b", size = 9755, upload-time = "2026-12-21T17:47:35.04Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/f1/55/159ea5eb51187e27d4ef528b09ea135b62657b1dee89f754a3c25da7b256/pyrig_pypi-4.2.20.tar.gz", hash = "sha256:5a5247ed51ece67fbef67726e28d7b4acd36d9679234330345f9ca0facae2bb8", size = 9765, upload-time = "2026-12-23T19:16:27.655Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f2/bb/a9338e0612bb87f359dad1be6b5844d92beba9ab2270075a89233492d325/pyrig_pypi-4.2.18-py3-none-any.whl", hash = "sha256:371c54ffa9d3c738aea32f431526fe0347f976c807a69923f3a22fb0f5f6ab44", size = 14428, upload-time = "2026-12-21T17:47:33.985Z" },
+    { url = "https://files.pythonhosted.org/packages/41/4c/1eb468a953164455a40a244627ef65ed335ba24a0209673f2ea9667b124f/pyrig_pypi-4.2.20-py3-none-any.whl", hash = "sha256:4d0e2680794fee439eba1dd2037a1e733848a365593a98d223a5aaf393cc86ab", size = 14428, upload-time = "2026-12-23T19:16:26.805Z" },
 ]
 
 [[package]]
